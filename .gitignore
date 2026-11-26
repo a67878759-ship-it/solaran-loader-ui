@@ -1,0 +1,38 @@
+# Visual Studio / MSBuild build output
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.obj
+*.exe
+*.pdb
+*.ipdb
+*.iobj
+*.ilk
+*.idb
+*.tlog
+*.log
+*.lastbuildstate
+*.res
+*.tli
+*.tlh
+
+# Visual Studio local user state
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.sln.docstates
+
+# Dear ImGui runtime state
+imgui.ini
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Backup locali
+*.bak
